@@ -47,15 +47,13 @@ The model demonstrated robust and highly generalizable discriminatory performanc
 
 **Note:** The linear Ferroptosis Risk Score (FRS) achieved exceptional stratification in TCGA (p < 0.0001) but failed in CGGA (p = 0.44), highlighting the necessity of non-linear ML models for cross-cohort generalization.
 
-**Figure 1: ROC Curve for CGGA External Validation**
+**Figure 1. ROC Curve for CGGA External Validation**
 
+\<p align="center">   \<img src="./images/CGGA_ROC_Curve.png" alt="ROC Curve for CGGA External Validation" width="750"> \</p>
 
-<!-- ![ROC Curve](images/CGGA_ROC_Curve.png) -->
+**Figure 2. Confusion Matrix on CGGA Cohort**
 
-**Figure 2: Confusion Matrix on CGGA Cohort**
-
-
-<!-- ![Confusion Matrix](images/CGGA_Confusion_Matrix.png) -->
+\<p align="center">   \<img src="./images/CGGA_Confusion_Matrix.png" alt="Confusion Matrix on CGGA Cohort" width="650"> \</p>
 
 ### Single-Cell RNA Sequencing
 
@@ -63,10 +61,10 @@ Single-cell analysis revealed that SLC7A11 is not uniformly expressed across all
 
 It is predominantly localized to specific malignant subpopulations (GFAP+ astrocytoma-like and OLIG2+ oligodendrocyte-like cells), with minimal expression in immune (PTPRC+) and macrophage/microglia (CD68+) compartments.
 
-**Figure 3: SLC7A11 Expression in CGGA Single Cells (UMAP)**
+**Figure 3. SLC7A11 Expression in CGGA Single Cells (UMAP)**
 
+\<p align="center">   \<img src="./images/SingleCell_UMAP_SLC7A11_Final.png" alt="SLC7A11 Expression in CGGA Single Cells (UMAP)" width="850"> \</p>
 
-<!-- ![UMAP Plot](images/SingleCell_UMAP_SLC7A11_Final.png) -->
 
 ---
 
@@ -337,8 +335,8 @@ A: Yes. The XGBoost + Quantile Transformation pipeline is highly modular and can
 **Alireza Rahi**
 
 - Email: [alireza.rahi@outlook.com](mailto:alireza.rahi@outlook.com)
-- LinkedIn: [Alireza Rahi](https://www.linkedin.com/in/alireza-rahi/)
-- GitHub: [AlirezaRahi](https://github.com/AlirezaRahi)
+- LinkedIn: [Alireza Rahi](https://www.linkedin.com/in/alireza-rahi-6938b4154/)
+- google scholar: [AlirezaRahi](https://scholar.google.com/citations?user=I2ASqS0AAAAJ&hl=en)
 
 ---
 
