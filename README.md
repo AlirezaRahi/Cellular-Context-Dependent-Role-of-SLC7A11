@@ -49,11 +49,13 @@ The model demonstrated robust and highly generalizable discriminatory performanc
 
 **Figure 1. ROC Curve for CGGA External Validation**
 
-\<p align="center">   \<img src="./images/CGGA_ROC_Curve.png" alt="ROC Curve for CGGA External Validation" width="750"> \</p>
+![ROC Curve for CGGA External Validation](images/CGGA_ROC_Curve.png)
 
 **Figure 2. Confusion Matrix on CGGA Cohort**
 
-\<p align="center">   \<img src="./images/CGGA_Confusion_Matrix.png" alt="Confusion Matrix on CGGA Cohort" width="650"> \</p>
+![Confusion Matrix on CGGA Cohort](images/CGGA_Confusion_Matrix.png)
+
+---
 
 ### Single-Cell RNA Sequencing
 
@@ -63,8 +65,7 @@ It is predominantly localized to specific malignant subpopulations (GFAP+ astroc
 
 **Figure 3. SLC7A11 Expression in CGGA Single Cells (UMAP)**
 
-\<p align="center">   \<img src="./images/SingleCell_UMAP_SLC7A11_Final.png" alt="SLC7A11 Expression in CGGA Single Cells (UMAP)" width="850"> \</p>
-
+![SLC7A11 Expression in CGGA Single Cells (UMAP)](images/SingleCell_UMAP_SLC7A11_Final.png)
 
 ---
 
