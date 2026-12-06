@@ -8,7 +8,6 @@ import os
 base_path = r"C:\Alex\Projects\medai_env_py3.10\00-python_new_project\SLC7A11"
 df = pd.read_csv(os.path.join(base_path, "master_dataset.csv"), index_col=0)
 
-# 1. تفکیک تومورها (مثل مرحله قبل)
 def map_tumor_type(row):
     icd = str(row.get('icd_o_3_histology', ''))
     if icd == '9440/3': return 'GBM'
@@ -20,13 +19,11 @@ def map_tumor_type(row):
 
 df['Tumor_Type'] = df.apply(map_tumor_type, axis=1)
 
-# 2. آماده‌سازی داده‌های بقا
 df_surv = df.dropna(subset=['SLC7A11', 'OS', 'OS.time', 'Tumor_Type']).copy()
 df_surv['OS_months'] = df_surv['OS.time'] / 30.44 
 median_expr = df_surv['SLC7A11'].median()
 df_surv['Expression_Group'] = np.where(df_surv['SLC7A11'] > median_expr, 'High', 'Low')
 
-# 3. رسم نمودار برای LGG و GBM به صورت جداگانه
 fig, axes = plt.subplots(1, 2, figsize=(16, 7))
 
 for i, tumor in enumerate(['LGG', 'GBM']):
