@@ -8,7 +8,6 @@ df = pd.read_csv(os.path.join(base_path, "master_dataset.csv"), index_col=0)
 
 df['age'] = pd.to_numeric(df['age_at_initial_pathologic_diagnosis'], errors='coerce')
 
-# تبدیل درجه تومور به عدد (G2=2, G3=3)
 df['grade_num'] = df['neoplasm_histologic_grade'].str.extract(r'G(\d+)').astype(float)
 
 df['OS_months'] = df['OS.time'] / 30.44
