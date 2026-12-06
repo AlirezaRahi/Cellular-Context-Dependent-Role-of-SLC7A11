@@ -8,7 +8,6 @@ import zipfile
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-# 1. تنظیم مسیرها
 tcga_path = r"C:\Alex\Projects\medai_env_py3.10\00-python_new_project\SLC7A11"
 cgga_path = r"C:\Alex\new_work\Dataset4"
 
@@ -44,7 +43,6 @@ final_cgga = merged_cgga.dropna(subset=['Target_GBM', 'age'] + available_genes).
 X_cgga = final_cgga[available_genes + ['age']]
 y_cgga = final_cgga['Target_GBM']
 
-# --- بارگذاری TCGA ---
 print("\nLoading TCGA Data...")
 tcga_df = pd.read_csv(os.path.join(tcga_path, "master_dataset.csv"), index_col=0)
 def map_tcga_target(row):
@@ -60,10 +58,6 @@ tcga_ml = tcga_df[available_genes + ['age', 'Target_GBM']].dropna()
 X_tcga = tcga_ml[available_genes + ['age']]
 y_tcga = tcga_ml['Target_GBM']
 
-# ==========================================
-# 🚀 رفع ایراد داور با Quantile Transformation
-# ==========================================
-# این روش توزیع هر دو دیتاست را بدون استفاده از لیبل‌ها، به یک توزیع نرمال تبدیل می‌کند
 qt_tcga = QuantileTransformer(output_distribution='normal', random_state=42)
 X_tcga_scaled = qt_tcga.fit_transform(X_tcga)
 
@@ -82,12 +76,8 @@ model = xgb.XGBClassifier(
 )
 model.fit(X_tcga_scaled, y_tcga)
 
-# پیش‌بینی احتمالات
 y_prob_cgga = model.predict_proba(X_cgga_scaled)[:, 1]
 
-# ==========================================
-# 🚀 تنظیم آستانه بهینه (Threshold Optimization)
-# ==========================================
 fpr, tpr, thresholds = roc_curve(y_cgga, y_prob_cgga)
 optimal_idx = np.argmax(tpr - fpr)
 optimal_threshold = thresholds[optimal_idx]
@@ -100,9 +90,7 @@ print(f"AUC-ROC on CGGA: {roc_auc_score(y_cgga, y_prob_cgga):.3f}")
 print("\nClassification Report (Optimized):")
 print(classification_report(y_cgga, y_pred_cgga_optimal, zero_division=0))
 
-# ==========================================
-# رسم نمودارها
-# ==========================================
+
 print("\nGenerating ROC and Confusion Matrix plots...")
 
 roc_auc = auc(fpr, tpr)
