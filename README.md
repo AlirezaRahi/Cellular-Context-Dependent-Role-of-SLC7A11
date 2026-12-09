@@ -239,7 +239,7 @@ If you use this code in your research, please cite:
 
 - **Title:** Cellular Context-Dependent Role of SLC7A11 in Ferroptosis Resistance and Tumor Progression in Adult Diffuse Glioma: An Integrative Multi-Cohort, Single-Cell, and Machine Learning Study
 - **Journal:** Under Review / To be updated
-- **DOI:** To be updated
+- **DOI:** https://doi.org/10.21203/rs.3.rs-11974048/v1
 - **Publication Date:** To be updated
 
 **GitHub Release:** v1.0.0
